@@ -1,0 +1,44 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GA2</title>  
+
+  <!-- Fuente estilo militar/tecnológica -->
+   <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  
+  <!-- Íconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="container">
+    <div class="perfil" style="text-align:center;">
+        <!-- Logo FAA -->
+        <h1>
+            Grupo Aéreo 2
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Argentina.svg" 
+                alt="Bandera Argentina" 
+                class="banderita">
+        </h1>
+        
+        <div id="fecha"></div>
+        <span>Conectando el cielo con la tierra</span>
+    </div>
+
+    <div class="agregar-tarea">
+        <input type="text" id="input" placeholder="Agregar una tarea">
+        <i id="boton-enter" class="fas fa-plus-circle"></i>
+    </div>
+
+    <div class="seccion-tarea">
+        <h3>Tareas Pendientes</h3>
+        <ul id="lista"></ul>
+    </div>   
+</div>
+
+<script src="script.js"></script>
+</body>
